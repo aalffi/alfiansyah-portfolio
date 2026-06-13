@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dev / planning artifacts (not part of the deployable app)
+plan.md
+prd.md
+CV*.pdf
+*.pdf
